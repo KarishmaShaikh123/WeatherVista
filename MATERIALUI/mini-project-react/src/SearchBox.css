@@ -1,0 +1,25 @@
+/* .SearchBox{
+
+margin-bottom:25px;
+
+}
+
+.SearchBox form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+ */
+
+
+
+
+.SearchBox {
+text-align: center;
+margin-bottom: 25px;
+}
